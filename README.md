@@ -114,17 +114,29 @@ Die Bilddateien müssen im selben Ordner wie `main.py` liegen.
 
 ---
 
-## 3. Data Science: Übungsaufgabe
+## 3. Data Science: Neuronales Netz mit TensorFlow
 
 Im Ordner `data-science-uebung` liegt eine Übungsaufgabe aus meinem
 Kurs „Python Data Science und Machine Learning" bei GoIT. Ich habe
 bisher keine eigenen Data-Science-Projekte, sondern nur Übungen aus
-dem Kurs gemacht. Diese Aufgabe ist ein Beispiel dafür.
+dem Kurs gemacht.
 
-**Aufgabe:** HIER IN EINEM SATZ SCHREIBEN, WORUM ES GEHT
+**Aufgabe:** Ein vollständig verbundenes neuronales Netz (zwei
+versteckte Schichten mit Sigmoid-Aktivierung, Softmax am Ausgang)
+mit TensorFlow auf niedriger Ebene aufbauen und mit dem
+MNIST-Datensatz (handgeschriebene Ziffern) trainieren.
 
-**Verwendete Tools:** Python, Jupyter Notebook, WEITERE TOOLS
-(z. B. pandas, matplotlib)
+**Was im Notebook gemacht wird:**
 
-Die Datei `NAME-DES-NOTEBOOKS.ipynb` kann direkt auf GitHub
+- Daten laden, normalisieren (Pixelwerte von 0 bis 1) und die
+  28×28-Bilder in Vektoren umformen
+- Eigene Netzwerk-Klassen, Verlustfunktion (Kreuzentropie) und
+  Trainingsschleife
+- Diagramme zu Verlust und Genauigkeit
+- Auswertung mit Testdaten und Classification Report
+
+**Verwendete Tools:** Python, Jupyter Notebook, TensorFlow, Keras,
+NumPy, matplotlib, scikit-learn
+
+Die Datei `mnist-neuronales-netz.ipynb` kann direkt auf GitHub
 angesehen werden.
