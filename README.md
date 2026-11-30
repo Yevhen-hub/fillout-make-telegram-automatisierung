@@ -1,6 +1,6 @@
 # fillout-make-telegram-automatisierung
-No-Code-Automatisierung: Fillout-Formular → Make → Google Sheets → Telegram-Benachrichtigung. Erstellt nach einem 7-Tage-Webinar zur KI-Automatisierung.
 
+No-Code-Automatisierung: Fillout-Formular → Make → Google Sheets → Telegram-Benachrichtigung. Erstellt nach einem 7-Tage-Webinar zur KI-Automatisierung.
 
 ## Über das Projekt
 
@@ -49,6 +49,14 @@ Der Text der Nachricht ist auf Ukrainisch, weil nur ich sie lese.
 
 **Deutsche Übersetzung der Nachricht:**
 > 🔥 Neue Therapie-Anmeldung: Test! 📧 E-Mail: Test
+
+## Make-Blueprint
+
+Die Datei `integration-fillout-forms.json` enthält den kompletten
+Ablauf des Make-Szenarios. Sie kann in Make über „Import blueprint"
+geladen werden. Zugangsdaten (Token, IDs) sind entfernt.
+
+Die Datei `beispiel-anmeldungen.csv` enthält erfundene Beispieldaten.
 
 ## Verwendete Tools
 
